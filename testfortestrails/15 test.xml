@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite>
+	<id>S1</id>
+	<name>Master</name>
+	<description></description>
+	<sections>
+		<section>
+		<name>testfortestrails</name>
+		<description></description>
+						<cases>
+												<case>
+				<id>C1</id>
+				<title>Тест на успешную отправку формы с валидными данными</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>Medium</priority>
+								<assignedto>John John</assignedto>
+												<estimate>60</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Перейти на страницу «Зв&apos;язатися з нами».
+
+2)Заполнить все поля: имя, телефон, email, комментарий.
+
+3)Приложить документ.
+
+4)Принять условия политики конфиденциальности.
+
+5)Нажать кнопку «Відправити».</steps>
+											<expected>Форма успешно отправлена, появляется сообщение об успешной отправке.</expected>
+									</custom>
+							</case>
+															<case>
+				<id>C2</id>
+				<title>Тест на обязательность поля «Ім&apos;я»</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>High</priority>
+								<assignedto>John John</assignedto>
+												<estimate>60</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Перейти на страницу «Зв&apos;язатися з нами».
+
+2)Оставить поле «Ім&apos;я» пустым.
+
+3)Заполнить остальные поля.
+
+4)Нажать кнопку «Відправити».</steps>
+											<expected>Появляется сообщение об ошибке, что поле «Ім&apos;я» обязательно для заполнения.</expected>
+									</custom>
+							</case>
+															<case>
+				<id>C3</id>
+				<title>Тест на обязательность поля «Телефон»</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>High</priority>
+								<assignedto>John John</assignedto>
+												<estimate>60</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Перейти на страницу «Зв&apos;язатися з нами».
+
+2)Оставить поле «Телефон» пустым.
+
+3)Заполнить остальные поля.
+
+4)Нажать кнопку «Відправити».</steps>
+											<expected>Появляется сообщение об ошибке, что поле «Телефон» обязательно для заполнения.</expected>
+									</custom>
+							</case>
+															<case>
+				<id>C4</id>
+				<title>Тест на обязательность поля «E-mail»</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>High</priority>
+								<assignedto>John John</assignedto>
+												<estimate>60</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Перейти на страницу «Зв&apos;язатися з нами».
+
+2)Оставить поле «E-mail» пустым.
+
+3)Заполнить остальные поля.
+
+4)Нажать кнопку «Відправити».</steps>
+											<expected>Появляется сообщение об ошибке, что поле «E-mail» обязательно для заполнения.</expected>
+									</custom>
+							</case>
+															<case>
+				<id>C5</id>
+				<title>Тест на обязательность поля «Коментар»</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>Medium</priority>
+								<assignedto>John John</assignedto>
+												<estimate>120</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Перейти на страницу «Зв&apos;язатися з нами».
+
+2)Оставить поле «Коментар» пустым.
+
+3)Заполнить остальные поля.
+
+4)Нажать кнопку «Відправити».</steps>
+											<expected>Появляется сообщение об ошибке, что поле «Коментар» обязательно для заполнения.</expected>
+									</custom>
+							</case>
+															<case>
+				<id>C6</id>
+				<title>Тест на корректность формата email</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>High</priority>
+								<assignedto>John John</assignedto>
+												<estimate>120</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Перейти на страницу «Зв&apos;язатися з нами».
+
+2)В поле «E-mail» ввести некорректный email (например, «test@»).
+
+3)Заполнить остальные поля.
+
+4)Нажать кнопку «Відправити».</steps>
+											<expected>Появляется сообщение об ошибке, что введённый email некорректен.</expected>
+									</custom>
+							</case>
+															<case>
+				<id>C7</id>
+				<title>Тест на успешную отправку формы без прикрепления документа</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>Medium</priority>
+								<assignedto>John John</assignedto>
+												<estimate>120</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Перейти на страницу «Зв&apos;язатися з нами».
+
+2)Заполнить все поля.
+
+3)Не прикреплять документ.
+
+4)Нажать кнопку «Відправити».</steps>
+											<expected>Форма успешно отправлена, появляется сообщение об успешной отправке.</expected>
+									</custom>
+							</case>
+															<case>
+				<id>C8</id>
+				<title>Тест на успешную отправку формы с прикреплением документа</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>Medium</priority>
+								<assignedto>John John</assignedto>
+												<estimate>120</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Перейти на страницу «Зв&apos;язатися з нами».
+
+2)Заполнить все поля.
+
+3)Прикрепить документ.
+
+4)Нажать кнопку «Відправити».</steps>
+											<expected>Форма успешно отправлена, появляется сообщение об успешной отправке.</expected>
+									</custom>
+							</case>
+															<case>
+				<id>C9</id>
+				<title>Тест на отображение сообщения об успешной отправке</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>Medium</priority>
+								<assignedto>John John</assignedto>
+												<estimate>120</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Перейти на страницу «Зв&apos;язатися з нами».
+
+2)Заполнить все поля.
+
+3)Нажать кнопку «Відправити».</steps>
+											<expected>Появляется сообщение «Ваше звернення успішно надіслано».</expected>
+									</custom>
+							</case>
+															<case>
+				<id>C10</id>
+				<title>Тест на корректность отображения кнопки «Відправити»</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>Medium</priority>
+								<assignedto>John John</assignedto>
+												<estimate>180</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Перейти на страницу «Зв&apos;язатися з нами».
+
+2)Проверить наличие кнопки «Відправити».</steps>
+											<expected>Кнопка «Відправити» отображается корректно.</expected>
+									</custom>
+							</case>
+															<case>
+				<id>C11</id>
+				<title>Тест на отправку формы с пустыми полями</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>Medium</priority>
+								<assignedto>John John</assignedto>
+												<estimate>60</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Перейти на страницу «Зв&apos;язатися з нами».
+
+2)Оставить все поля пустыми.
+
+3)Нажать кнопку «Відправити».</steps>
+											<expected>Появляется сообщение об ошибке, что все поля обязательны для заполнения.</expected>
+									</custom>
+							</case>
+															<case>
+				<id>C12</id>
+				<title>Тест на отправку формы с некорректным номером телефона</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>Medium</priority>
+								<assignedto>John John</assignedto>
+												<estimate>60</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Перейти на страницу «Зв&apos;язатися з нами».
+
+2)Ввести некорректный номер телефона (например, «123»).
+
+3)Заполнить остальные поля.
+
+4)Нажать кнопку «Відправити».</steps>
+											<expected>Появляется сообщение об ошибке, что введённый номер телефона некорректен.</expected>
+									</custom>
+							</case>
+															<case>
+				<id>C13</id>
+				<title>Тест на отправку формы без принятия условий политики конфиденциальности</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>Medium</priority>
+								<assignedto>John John</assignedto>
+												<estimate>60</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Перейти на страницу «Зв&apos;язатися з нами».
+
+2)Заполнить все поля.
+
+3)Не принять условия политики конфиденциальности.
+
+4)Нажать кнопку «Відправити».</steps>
+											<expected>Появляется сообщение об ошибке, что необходимо принять условия политики конфиденциальности</expected>
+									</custom>
+							</case>
+															<case>
+				<id>C14</id>
+				<title>Тест на отправку формы с неподдерживаемым форматом документа</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>Medium</priority>
+								<assignedto>John John</assignedto>
+												<estimate>60</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Перейти на страницу «Зв&apos;язатися з нами».
+
+2)Заполнить все поля.
+
+3)Прикрепить документ неподдерживаемого формата (например, «.exe»).
+
+4)Нажать кнопку «Відправити».</steps>
+											<expected>Появляется сообщение об ошибке, что формат документа неподдерживаемый.</expected>
+									</custom>
+							</case>
+															<case>
+				<id>C15</id>
+				<title>Тест на отправку формы при отсутствии интернет-соединения</title>
+												<template>Test Case (Text)</template>
+																<type>Functional</type>
+																<priority>Medium</priority>
+								<assignedto>John John</assignedto>
+												<estimate>60</estimate>
+																								<references></references>
+																												<custom>
+											<automation_type><id>0</id><value> None</value></automation_type>
+											<steps>1)Отключить интернет-соединение.
+
+2)Перейти на страницу «Зв&apos;язатися з нами».
+
+3)Заполнить все поля.
+
+4)Нажать кнопку «Відправити».</steps>
+											<expected>Появляется сообщение об ошибке, что невозможно отправить форму без интернет соединения.</expected>
+									</custom>
+							</case>
+								</cases>
+							</section>
+	</sections>
+</suite>
